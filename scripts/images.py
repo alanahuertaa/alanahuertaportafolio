@@ -25,7 +25,8 @@ for f in sorted(SRC.glob("*/*")):
     (OUT / f.parent.name).mkdir(parents=True, exist_ok=True)
     for sw in sizes:
         r = im if sw == w else im.resize((sw, round(h * sw / w)), Image.LANCZOS)
-        r.save(OUT / f.parent.name / f"{f.stem}-{sw}.webp", "WEBP", quality=80, method=5)
+        q = 92 if key == "site/retrato" else 80  # el retrato, con más calidad
+        r.save(OUT / f.parent.name / f"{f.stem}-{sw}.webp", "WEBP", quality=q, method=5)
     manifest[key] = {"w": w, "h": h, "sizes": sizes}
 
 (ROOT / "src" / "data").mkdir(parents=True, exist_ok=True)

@@ -28,7 +28,7 @@ export function About() {
             </div>
           </div>
           <div className="a-portrait">
-            <Img k={site.portrait} alt="Retrato de Alana María Huerta" sizes="(max-width: 760px) 80vw, 420px" eager />
+            <Img k={site.portrait} alt="Retrato de Alana María Huerta" sizes="(max-width: 760px) 100vw, 700px" eager />
             <IslandArt kind="about" className="a-island float" />
           </div>
         </div>
