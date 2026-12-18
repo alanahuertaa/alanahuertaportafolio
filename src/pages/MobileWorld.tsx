@@ -32,7 +32,7 @@ export function MobileWorld({ focus }: { focus: 'home' | 'projects' }) {
           <a className="btn btn-solid" href="#proyectos" onClick={(e) => { if (focus === 'projects') { e.preventDefault(); archRef.current?.scrollIntoView({ behavior: 'smooth' }); } }}>Comenzar a explorar</a>
           <a className="btn btn-ghost" href="#contacto">Conocerme</a>
         </div>
-        <p className="m-scroll script" aria-hidden="true">Desliza para descender ↓</p>
+        <p className="m-scroll" aria-hidden="true">Desliza para descender ↓</p>
       </section>
 
       <div className="m-path">

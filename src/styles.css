@@ -4,7 +4,7 @@
    IDEA    maquetas arquitectónicas flotando en una hora dorada permanente
    PICTURE el mundo 3D (escritorio) / islas ilustradas 2.5D (móvil y cabeceras)
    COLOUR  arena, marfil, piedra y tinta + terracota; cada isla aporta su paleta
-   TYPE    Cormorant Garamond (titulares) + Manrope (interfaz y texto) + Leckerli One (acentos)
+   TYPE    Cormorant Garamond (titulares) + Manrope (interfaz y texto)
    ───────────────────────────────────────────── */
 :root {
   color-scheme: light;
@@ -15,7 +15,6 @@
   --tinta-2: #514840;
   --terracota: #b04f2a;
   --serif: 'Cormorant Garamond', 'Cormorant', Georgia, serif;
-  --script: 'Leckerli One', 'Cormorant Garamond', cursive;
   --sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px; --s9: 96px;
   --r: 14px;
@@ -525,12 +524,3 @@ a.c-card:hover .kicker { color: #e8b48f; }
 .loopvid-btn { position: absolute; right: max(var(--pad), 16px); bottom: 16px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .5); background: rgba(12, 10, 16, .55); color: #fff; font-size: 14px; cursor: pointer; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .loopvid-btn:hover { background: rgba(12, 10, 16, .8); }
 .theme-amari .b-pair .zoom:nth-child(2) { background: #a4471c; display: grid; place-items: center; padding: 8%; align-self: stretch; }
-
-/* Acentos con Leckerli One: frases cortas y cálidas */
-.script { font-family: var(--script) !important; font-weight: 400 !important; font-style: normal !important; letter-spacing: 0; }
-.title-plate { font: 400 clamp(40px, 4.6vw, 64px)/1 var(--script); color: var(--terracota); text-shadow: 0 2px 24px rgba(255, 255, 255, .9); }
-h1 .script { color: var(--terracota); }
-.c-hero h1.script { color: var(--terracota); font-size: clamp(56px, 8vw, 104px); line-height: 1.1; }
-.a-cta h2.script { color: var(--tinta); font-size: clamp(30px, 3.6vw, 46px); line-height: 1.15; }
-.footer-line.script { font-size: clamp(26px, 3vw, 36px); line-height: 1.25; color: #f2c9a6; }
-.m-scroll.script { font-size: 20px; color: var(--terracota); }

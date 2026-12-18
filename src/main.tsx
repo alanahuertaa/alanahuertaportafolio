@@ -8,7 +8,6 @@ import '@fontsource/manrope/400.css';
 import '@fontsource/manrope/500.css';
 import '@fontsource/manrope/600.css';
 import '@fontsource/manrope/800.css';
-import '@fontsource/leckerli-one/400.css';
 import './styles.css';
 
 createRoot(document.getElementById('root')!).render(
