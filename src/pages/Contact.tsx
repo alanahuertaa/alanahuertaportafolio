@@ -30,7 +30,7 @@ export function Contact() {
         <div className="c-hero-grid">
           <div>
             <p className="kicker">Contacto · Isla mirador</p>
-            <h1>Hablemos.</h1>
+            <h1 className="script">Hablemos.</h1>
             <p className="c-lead">Estoy abierta a proyectos, colaboraciones y prácticas. Escríbeme y te respondo lo antes posible.</p>
             <div className="c-mail">
               <a href={`mailto:${site.email}`}>{site.email}</a>

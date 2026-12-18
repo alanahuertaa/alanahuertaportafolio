@@ -19,7 +19,7 @@ export function About() {
         <div className="a-hero-grid">
           <div className="a-hero-txt">
             <p className="kicker">About · Isla</p>
-            <h1>Hola, soy Alana.</h1>
+            <h1>Hola, soy <span className="script">Alana</span>.</h1>
             {site.about.map((p) => <p key={p} className="a-p">{p}</p>)}
             <p className="a-p">{site.objective}</p>
             <div className="intro-cta">
@@ -113,7 +113,7 @@ export function About() {
       </section>
 
       <section className="a-cta reveal">
-        <h2>¿Creamos algo juntos?</h2>
+        <h2 className="script">¿Creamos algo juntos?</h2>
         <a className="btn btn-solid" href="#contacto">Ir a contacto</a>
       </section>
 

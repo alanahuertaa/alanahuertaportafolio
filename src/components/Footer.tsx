@@ -4,7 +4,7 @@ export function Footer() {
   return (
     <footer className="footer">
       <div className="footer-in">
-        <p className="footer-line">Gracias por explorar el archipiélago.</p>
+        <p className="footer-line script">Gracias por explorar el archipiélago.</p>
         <div className="footer-cols">
           <a className="footer-mail" href={`mailto:${site.email}`}>{site.email}</a>
           <ul className="footer-social">
